@@ -1,2 +1,2 @@
 # QuoteSprint-
-Quoting software for small trade businesses.
+Quoting software for small trade businesses..
